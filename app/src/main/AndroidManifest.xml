@@ -24,7 +24,7 @@
         android:theme="@style/Theme.TheCam">
 
         <activity
-            android:name=".MainActivity"
+            android:name=".WelcomeActivity"
             android:exported="true"
             android:theme="@style/Theme.App.Starting">
             <intent-filter>
@@ -32,6 +32,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
 
         <activity android:name=".GalleryActivity" android:label="App Gallery" />
         <activity android:name=".PhotoPreviewActivity" android:theme="@style/Theme.TheCam" />
