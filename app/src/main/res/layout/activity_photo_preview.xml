@@ -24,6 +24,11 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="#40000000"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="8dp"
+
             app:navigationIcon="@android:drawable/ic_menu_revert"
             app:navigationIconTint="@android:color/white"
             app:title="Photo Preview"

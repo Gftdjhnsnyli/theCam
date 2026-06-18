@@ -140,11 +140,6 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        binding.btnFilter.setOnClickListener(v -> {
-            binding.adjustmentLayout.setVisibility(View.GONE);
-            binding.filterScrollView.setVisibility(
-                    binding.filterScrollView.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
-        });
 
         binding.btnAdjust.setOnClickListener(v -> {
             binding.filterScrollView.setVisibility(View.GONE);

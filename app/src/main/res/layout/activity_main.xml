@@ -226,13 +226,7 @@
                 app:icon="@android:drawable/ic_menu_edit"
                 app:iconSize="24dp" />
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnFilter"
-                style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
-                android:layout_width="64dp"
-                android:layout_height="64dp"
-                app:icon="@android:drawable/ic_menu_manage"
-                app:iconSize="28dp" />
+
         </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
